@@ -1,0 +1,6 @@
+{
+  "name": "NeerVayu: UrbanIQ Node",
+  "description": "A production-grade Civic & Environmental Intelligence Platform that leverages computer vision zero-shot colorimetry and spatio-temporal plume dispersion mapping to audit industrial waste and coordinate municipal response.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
